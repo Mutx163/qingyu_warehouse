@@ -2,7 +2,7 @@
 # 由 scripts/build_search_index.py 自动生成，请勿手动编辑。
 # 用途：轻屿课表教务导入的「按适配器（脚本）名称搜索」全局索引——
 # App 一次请求即可覆盖全部学校的细分脚本，无需逐校拉取 adapters.yaml。
-version_id: "IDX_8cac35b0219be8aa"
+version_id: "IDX_284c31f27537ea87"
 schools:
   - id: "GLOBAL_TOOLS"
     adapters:
@@ -958,6 +958,10 @@ schools:
     adapters:
       - adapter_id: "QJNU_01"
         adapter_name: "曲靖师范学院教务系统"
+  - id: "WYNU"
+    adapters:
+      - adapter_id: "WYNU_01"
+        adapter_name: "滇西科技师范学院教务系统"
   - id: "SCEMI"
     adapters:
       - adapter_id: "SCEMI_01"
