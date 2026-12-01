@@ -1457,3 +1457,8 @@ schools:
     name: "天津理工大学"
     initial: "T"
     resource_folder: "TJUT"    
+
+  - id: "YLNU"
+    name: "伊犁师范大学"
+    initial: "Y"
+    resource_folder: "YLNU"
