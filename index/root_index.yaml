@@ -1073,10 +1073,10 @@ schools:
     initial: "H"
     resource_folder: "HPU"
 
-  - id: "CQEPC"
+  - id: "CQHT"
     name: "重庆航天职业技术学院"
     initial: "C"
-    resource_folder: "CQEPC"
+    resource_folder: "CQHT"
 
   - id: "BTBU"
     name: "北京工商大学"
@@ -1303,6 +1303,11 @@ schools:
     initial: "C"
     resource_folder: "CCSUT"
 
+  - id: "CQEPC"
+    name: "重庆航天职业技术学院"
+    initial: "C"
+    resource_folder: "CQEPC"
+
   - id: "CAU"
     name: "中国农业大学"
     initial: "C"
@@ -1467,3 +1472,8 @@ schools:
     name: "伊犁师范大学"
     initial: "Y"
     resource_folder: "YLNU"
+
+  - id: "YZPC"
+    name: "扬州职业技术大学"
+    initial: "Y"
+    resource_folder: "YZPC"
