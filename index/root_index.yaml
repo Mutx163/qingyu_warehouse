@@ -1458,11 +1458,6 @@ schools:
     initial: "J"
     resource_folder: "JLUCT"
 
-  - id: "JXUTCM"
-    name: "江西中医药大学"
-    initial: "J"
-    resource_folder: "JXUTCM"
-
   - id: "TJUT"
     name: "天津理工大学"
     initial: "T"
@@ -1477,3 +1472,13 @@ schools:
     name: "扬州职业技术大学"
     initial: "Y"
     resource_folder: "YZPC"
+
+  - id: "JUWP"
+    name: "江西水利电力大学"
+    initial: "J"
+    resource_folder: "JUWP"
+
+  - id: "JXUTCM"
+    name: "江西中医药大学"
+    initial: "J"
+    resource_folder: "JXUTCM"

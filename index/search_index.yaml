@@ -2,7 +2,7 @@
 # 由 scripts/build_search_index.py 自动生成，请勿手动编辑。
 # 用途：轻屿课表教务导入的「按适配器（脚本）名称搜索」全局索引——
 # App 一次请求即可覆盖全部学校的细分脚本，无需逐校拉取 adapters.yaml。
-version_id: "IDX_6628dbcb27053a75"
+version_id: "IDX_39e7b29d7257dbf5"
 schools:
   - id: "GLOBAL_TOOLS"
     adapters:
@@ -1206,10 +1206,6 @@ schools:
     adapters:
       - adapter_id: "JLUCT_01"
         adapter_name: "吉林化工大学乘方教务"
-  - id: "JXUTCM"
-    adapters:
-      - adapter_id: "JXUTCM"
-        adapter_name: "江西中医药大学教务系统"
   - id: "TJUT"
     adapters:
       - adapter_id: "TJUT_01"
@@ -1222,3 +1218,13 @@ schools:
     adapters:
       - adapter_id: "YZPC_01"
         adapter_name: "扬州职业技术大学教务系统"
+  - id: "JUWP"
+    adapters:
+      - adapter_id: "JUWP_01"
+        adapter_name: "江西水利电力大学教务系统"
+      - adapter_id: "JUWP_02"
+        adapter_name: "江西水利电力大学教务系统(直连登录)"
+  - id: "JXUTCM"
+    adapters:
+      - adapter_id: "JXUTCM"
+        adapter_name: "江西中医药大学教务系统"
