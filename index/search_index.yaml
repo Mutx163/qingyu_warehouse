@@ -2,7 +2,7 @@
 # 由 scripts/build_search_index.py 自动生成，请勿手动编辑。
 # 用途：轻屿课表教务导入的「按适配器（脚本）名称搜索」全局索引——
 # App 一次请求即可覆盖全部学校的细分脚本，无需逐校拉取 adapters.yaml。
-version_id: "IDX_39e7b29d7257dbf5"
+version_id: "IDX_6ad2704642ff9ce4"
 schools:
   - id: "GLOBAL_TOOLS"
     adapters:
@@ -1082,10 +1082,6 @@ schools:
     adapters:
       - adapter_id: "CCSUT_01"
         adapter_name: "长沙工业学院超星教务"
-  - id: "CAU"
-    adapters:
-      - adapter_id: "CAU_01"
-        adapter_name: "本科生教务管理一体化平台"
   - id: "JDZVUA"
     adapters:
       - adapter_id: "JDZVUA"
@@ -1172,12 +1168,6 @@ schools:
     adapters:
       - adapter_id: "ZSC_01"
         adapter_name: "电子科技大学中山学院强智教务系统"
-  - id: "ZZUCVC"
-    adapters:
-      - adapter_id: "ZZUCVC_01"
-        adapter_name: "郑州城建职业学院青果教务（教务系统直连）"
-      - adapter_id: "ZZUCVC_02"
-        adapter_name: "郑州城建职业学院青果教务（智慧校园门户入口）"
   - id: "WIT"
     adapters:
       - adapter_id: "WIT_01"
@@ -1228,3 +1218,21 @@ schools:
     adapters:
       - adapter_id: "JXUTCM"
         adapter_name: "江西中医药大学教务系统"
+  - id: "YZNU"
+    adapters:
+      - adapter_id: "YZNU_01"
+        adapter_name: "长江师范学院教学一体化服务平台"
+  - id: "CAU"
+    adapters:
+      - adapter_id: "CAU_01"
+        adapter_name: "本科生教务管理一体化平台"
+  - id: "UCASS"
+    adapters:
+      - adapter_id: "UCASS_01"
+        adapter_name: "中国社会科学院大学（本科教务）"
+  - id: "ZZUCVC"
+    adapters:
+      - adapter_id: "ZZUCVC_01"
+        adapter_name: "郑州城建职业学院青果教务（教务系统直连）"
+      - adapter_id: "ZZUCVC_02"
+        adapter_name: "郑州城建职业学院青果教务（智慧校园门户入口）"

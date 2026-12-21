@@ -1308,11 +1308,6 @@ schools:
     initial: "C"
     resource_folder: "CCSUT"
 
-  - id: "CAU"
-    name: "中国农业大学"
-    initial: "C"
-    resource_folder: "CAU"
-
   - id: "JDZVUA"
     name: "景德镇艺术职业大学"
     initial: "J"
@@ -1418,11 +1413,6 @@ schools:
     initial: "Z"
     resource_folder: "ZSC"
 
-  - id: "ZZUCVC"
-    name: "郑州城建职业学院"
-    initial: "Z"
-    resource_folder: "ZZUCVC"
-
   - id: "WIT"
     name: "武汉工程大学"
     initial: "W"
@@ -1482,3 +1472,23 @@ schools:
     name: "江西中医药大学"
     initial: "J"
     resource_folder: "JXUTCM"
+
+  - id: "YZNU"
+    name: "长江师范学院"
+    initial: "C"
+    resource_folder: "YZNU"
+
+  - id: "CAU"
+    name: "中国农业大学"
+    initial: "C"
+    resource_folder: "CAU"
+
+  - id: "UCASS"
+    name: "中国社会科学院大学"
+    initial: "Z"
+    resource_folder: "UCASS"
+
+  - id: "ZZUCVC"
+    name: "郑州城建职业学院"
+    initial: "Z"
+    resource_folder: "ZZUCVC"
