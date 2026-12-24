@@ -6,10 +6,11 @@
 })();
 
 /* 山东大学强智教务课表适配
- * 入口：http://bkzhjx.wh.sdu.edu.cn/sso.jsp（本科生院页上的「智慧教学服务平台」链接）
+ * 入口：https://bkzhjx.wh.sdu.edu.cn/sso.jsp（本科生院页上的「智慧教学服务平台」链接）
  *      → 学校统一身份认证 pass.sdu.edu.cn/cas → 回到「智慧教学管理与服务平台」
- *      xsMainV.htmlx。注意 /jsxsd/ 那个地址是平台自带的登录页，学生账号进不去，
- *      必须走统一认证；脚本在认证后落地的任意页面点运行都能取到课表。
+ *      （平时为 xsMainV.jsp，选课期间会先落到临时中转页）。注意 /jsxsd/ 那个地址是
+ *      平台自带的登录页，学生账号进不去，必须走统一认证；只要认证通过回到
+ *      bkzhjx.wh.sdu.edu.cn 域下（无论在中转页还是主页，即使主页白屏），直接点运行都能取到课表。
  * 教务站：https://bkzhjx.wh.sdu.edu.cn/jsxsd/（域名带 wh，青岛校区学生同样使用，
  *        实测环境为青岛校区）
  * 课表页：#timetable 表格 + div.kbcontent（每格 div.kbcontent1 只有课名/周次/教室，
@@ -325,6 +326,9 @@ function parseSemesterOptions(doc) {
 async function fetchTimetableHtml(termValue) {
     if (!termValue) {
         const response = await fetch(TIMETABLE_URL, { credentials: "include" });
+        if (!response.ok) {
+            throw new Error(`获取课表失败（HTTP ${response.status}），请确认已完成统一身份认证并位于教务系统页面。`);
+        }
         return response.text();
     }
 
@@ -340,6 +344,9 @@ async function fetchTimetableHtml(termValue) {
         body: body.toString(),
         credentials: "include"
     });
+    if (!response.ok) {
+        throw new Error(`切换学期获取课表失败（HTTP ${response.status}），请稍后重试。`);
+    }
     return response.text();
 }
 
@@ -436,8 +443,21 @@ async function saveToApp(courses) {
     await window.shiguangBridgePromise.saveImportedCourses(JSON.stringify(courses));
 }
 
+function assertOnTimetableHost() {
+    const host = (typeof location !== "undefined" && location.hostname)
+        ? location.hostname.toLowerCase()
+        : "";
+    if (host === "pass.sdu.edu.cn") {
+        throw new Error("请先完成山东大学统一身份认证，待页面自动跳转回智慧教学管理与服务平台后再点击执行导入。");
+    }
+    if (host === "www.bkjx.sdu.edu.cn" || host === "bkjx.sdu.edu.cn") {
+        throw new Error("当前位于本科生院入口页，请先进入「智慧教学服务平台」并完成统一身份认证后再点击执行导入。");
+    }
+}
+
 async function runImportFlow() {
     try {
+        assertOnTimetableHost();
         showToast("正在获取 山东大学课表数据...");
 
         const initialDoc = await fetchTermDoc("");
