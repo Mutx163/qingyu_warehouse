@@ -1492,3 +1492,8 @@ schools:
     name: "郑州城建职业学院"
     initial: "Z"
     resource_folder: "ZZUCVC"
+
+  - id: "GDSSPT"
+    name: "广东松山职业技术学院"
+    initial: "G"
+    resource_folder: "GDSSPT"
