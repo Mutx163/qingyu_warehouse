@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://163366.xyz/schools.html"><strong>查询适配学校</strong></a> ·
-  <a href="https://github.com/Mutx163/mikcb/issues/new?template=warehouse_adapter.yml"><strong>申请适配或反馈问题</strong></a> ·
-  <a href="./docs/QUICK_START.md"><strong>开始编写适配</strong></a>
+  <a href="https://163366.xyz/schools.html"><strong>查询学校</strong></a> ·
+  <a href="https://github.com/Mutx163/mikcb/issues/new?template=warehouse_adapter.yml"><strong>申请与反馈</strong></a> ·
+  <a href="./docs/QUICK_START.md"><strong>编写适配</strong></a>
 </p>
 
 ---
@@ -77,7 +77,7 @@ GitCode 由 GitHub Actions 自动同步，仅用于拉取，最新内容以 GitH
 | [`index/`](./index/) | 学校总索引和自动生成的适配器名称搜索索引 |
 | [`resources/`](./resources/) | 正式脚本、元数据和通用模板 |
 | [`qingyu_only/`](./qingyu_only/) | 轻屿专属的校区、教学楼与分季作息数据，复用正式脚本 |
-| [`tools/CourseImporterTestTool/`](./tools/CourseImporterTestTool/) | 脚本调试、Bridge 模拟、结果预览和提交辅助 |
+| [测试工作台](./tools/CourseImporterTestTool/) | 脚本调试、Bridge 模拟、结果预览和提交辅助 |
 | [`docs/`](./docs/) | 上手、协议和提交说明 |
 
 浏览器扩展负责调试和验证，正式适配结果保存在 `resources/` 与 `index/`。轻屿专属数据放入 `qingyu_only/`，格式与校验方法见[目录说明](./qingyu_only/README.md)。
