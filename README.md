@@ -1,8 +1,26 @@
-# 轻屿课表 · 教务适配仓库
+<p align="center">
+  <a href="https://github.com/Mutx163/mikcb"><img src="https://raw.githubusercontent.com/Mutx163/mikcb/main/docs/app-icon.svg" width="96" height="96" alt="轻屿课表" /></a>
+</p>
 
-为[轻屿课表](https://github.com/Mutx163/mikcb)维护学校教务导入脚本、学校索引和浏览器调试工具。
+<h1 align="center">轻屿课表 · 教务适配</h1>
 
-[查询适配学校](https://163366.xyz/schools.html) · [申请适配或反馈问题](https://github.com/Mutx163/mikcb/issues/new?template=warehouse_adapter.yml) · [开始编写适配](./docs/QUICK_START.md)
+<p align="center">
+  <strong>学校教务导入脚本、学校索引和浏览器调试工具</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mutx163/qingyu_warehouse/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Mutx163/qingyu_warehouse/ci.yml?branch=main&amp;label=CI" alt="资源校验状态" /></a>
+  <a href="https://github.com/Mutx163/qingyu_warehouse/actions/workflows/sync-upstream.yml"><img src="https://img.shields.io/github/actions/workflow/status/Mutx163/qingyu_warehouse/sync-upstream.yml?branch=main&amp;label=Upstream%20Sync" alt="上游同步状态" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT 许可证" /></a>
+</p>
+
+<p align="center">
+  <a href="https://163366.xyz/schools.html"><strong>查询适配学校</strong></a> ·
+  <a href="https://github.com/Mutx163/mikcb/issues/new?template=warehouse_adapter.yml"><strong>申请适配或反馈问题</strong></a> ·
+  <a href="./docs/QUICK_START.md"><strong>开始编写适配</strong></a>
+</p>
+
+---
 
 ## 查询学校与反馈问题
 
